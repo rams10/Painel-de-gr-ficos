@@ -1,7 +1,7 @@
 name: Atualizar dados
 on:
   schedule:
-    - cron: "5 10-18 * * 1-5"   # a cada hora no pregão (horário de Brasília = UTC-3)
+    - cron: "5 13-21 * * 1-5"   # a cada hora no pregão (horário de Brasília = UTC-3)
     - cron: "0 */6 * * *"       # cripto e fechamento, a cada 6 horas
   workflow_dispatch:            # botão para rodar na mão
 permissions:
