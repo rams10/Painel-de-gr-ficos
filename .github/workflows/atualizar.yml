@@ -16,7 +16,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install yfinance pandas
-      - run: python atualizar_dados.py
+      - run: python atualizar_dadosgrafico.py
       - name: Salvar dados
         run: |
           git config user.name "atualizador"
