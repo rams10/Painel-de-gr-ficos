@@ -26,6 +26,9 @@ def simbolo_yahoo(s):
 
 def baixar(sym):
     df = yf.Ticker(sym).history(period=PERIODO, interval="1h", auto_adjust=False, actions=False)
+    if df.empty:  # alguns ativos não têm candles de 1h no Yahoo: usa os diários
+        df = yf.Ticker(sym).history(period="max", interval="1d", auto_adjust=False, actions=False)
+        print(f"{sym}: sem candles de 1h, usando diários ({len(df)} candles)")
     linhas = []
     for ts, r in df.iterrows():
         if pd.isna(r["Open"]) or pd.isna(r["Close"]):
