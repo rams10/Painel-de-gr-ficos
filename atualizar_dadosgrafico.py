@@ -11,7 +11,7 @@ import yfinance as yf
 # Edite aqui a sua lista de ativos.
 LISTA = {
     "Ações": ["PSSA3", "AXIA3", "BBSE3", "ITSA4", "BBDC4", "BBDC3", "ABCB4", "EGIE3", "CPFE3", "ALOS3", "ISAE4",
-              "ALUP4", "SAPR4", "KLBN4", "PETR4", "VALE3", "WEGE3", "SUZB3", "ITUB4", "B3SA3", "PRIO3", "BPAC3"],
+              "ALUP4", "SAPR4", "KLBN4", "PETR4", "VALE3", "WEGE3", "SUZB3", "ITUB4", "B3SA3", "PRIO3", "BPAC3", "JHSF3"],
     "FIIs": ["HGLG11", "BTLG11", "GGRC11", "XPML11", "MXRF11", "KNUQ11", "PMLL11"],
     "ETFs": ["XBCI11", "SPYI11", "GDIV11", "QQQI11", "GPUS11", "TECK11", "MUND11", "AURO11", "CHIP11"],
     "Cripto": ["BTC/USD", "ETH/USD"],
