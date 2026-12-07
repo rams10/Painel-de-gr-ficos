@@ -7,11 +7,10 @@ from pathlib import Path
 
 # (ETF para ler o gráfico, símbolo no Yahoo, ETF da B3 para comprar/alertar)
 PARES = [
-    ("SPY", "SPY", "GPUS11"),
+    ("SPY", "SPY", "GPUS11 / SPYI11"),
     ("VT", "VT", "MUND11"),
     ("TECK11", "TECK11.SA", "TECK11"),
-    ("QQQI", "QQQI", "QQQI11"),
-    ("SPYI", "SPYI", "SPYI11"),
+    ("QQQ", "QQQ", "QQQI11"),
     ("SMH", "SMH", "CHIP11"),
 ]
 PERIODOS = (50, 100, 200)
