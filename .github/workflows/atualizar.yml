@@ -17,6 +17,9 @@ jobs:
           python-version: "3.12"
       - run: pip install yfinance pandas
       - run: python atualizar_dadosgrafico.py
+      - name: Médias semanais (analista)
+        run: python atualizar_medias_semanais.py
+        continue-on-error: true
       - name: Salvar dados
         run: |
           git config user.name "atualizador"
